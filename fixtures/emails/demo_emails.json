@@ -1,0 +1,457 @@
+[
+  {
+    "provider_message_id": "syn-msg-001",
+    "sender": "ap@client01.synthetic.test",
+    "subject": "Re: INV-1046",
+    "body": "We expect to pay INV-1046 on 2026-12-29 via ACH.",
+    "received_at": "2026-12-18T01:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-002",
+    "sender": "ap@client02.synthetic.test",
+    "subject": "Payment sent for INV-1047",
+    "body": "We already paid INV-1047 by wire yesterday.",
+    "received_at": "2026-12-18T02:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-003",
+    "sender": "ap@client03.synthetic.test",
+    "subject": "Missing INV-1048",
+    "body": "We never received INV-1048. Please resend invoice.",
+    "received_at": "2026-12-18T03:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-004",
+    "sender": "ap@client04.synthetic.test",
+    "subject": "PO required for INV-1049",
+    "body": "We need a PO number on INV-1049 before AP can release it.",
+    "received_at": "2026-12-18T04:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-005",
+    "sender": "ap@client05.synthetic.test",
+    "subject": "Dispute on INV-1050",
+    "body": "We dispute INV-1050 due to an incorrect amount of $450.00.",
+    "received_at": "2026-12-18T05:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-006",
+    "sender": "ap@client06.synthetic.test",
+    "subject": "Partial payment INV-1051",
+    "body": "We sent a partial payment of $500.00 toward INV-1051.",
+    "received_at": "2026-12-18T06:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-007",
+    "sender": "ap@client07.synthetic.test",
+    "subject": "Status of INV-1052",
+    "body": "Can you confirm receipt for INV-1052?",
+    "received_at": "2026-12-18T07:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-008",
+    "sender": "ap@client08.synthetic.test",
+    "subject": "Following up",
+    "body": "Not sure who is handling this, checking with our controller.",
+    "received_at": "2026-12-18T08:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-009",
+    "sender": "ap@client09.synthetic.test",
+    "subject": "Holiday hours",
+    "body": "Our office will be closed next Friday for the holiday.",
+    "received_at": "2026-12-18T09:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-010",
+    "sender": "ap@client10.synthetic.test",
+    "subject": "Re: INV-1055",
+    "body": "We expect to pay INV-1055 on 2026-12-29 via ACH.",
+    "received_at": "2026-12-18T10:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-011",
+    "sender": "ap@client11.synthetic.test",
+    "subject": "Payment sent for INV-1056",
+    "body": "We already paid INV-1056 by wire yesterday.",
+    "received_at": "2026-12-18T11:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-012",
+    "sender": "ap@client12.synthetic.test",
+    "subject": "Missing INV-1057",
+    "body": "We never received INV-1057. Please resend invoice.",
+    "received_at": "2026-12-18T12:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-013",
+    "sender": "ap@client13.synthetic.test",
+    "subject": "PO required for INV-1058",
+    "body": "We need a PO number on INV-1058 before AP can release it.",
+    "received_at": "2026-12-18T13:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-014",
+    "sender": "ap@client14.synthetic.test",
+    "subject": "Dispute on INV-1059",
+    "body": "We dispute INV-1059 due to an incorrect amount of $450.00.",
+    "received_at": "2026-12-18T14:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-015",
+    "sender": "ap@client15.synthetic.test",
+    "subject": "Partial payment INV-1060",
+    "body": "We sent a partial payment of $500.00 toward INV-1060.",
+    "received_at": "2026-12-18T15:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-016",
+    "sender": "ap@client16.synthetic.test",
+    "subject": "Status of INV-1061",
+    "body": "Can you confirm receipt for INV-1061?",
+    "received_at": "2026-12-18T16:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-017",
+    "sender": "ap@client17.synthetic.test",
+    "subject": "Following up",
+    "body": "Not sure who is handling this, checking with our controller.",
+    "received_at": "2026-12-18T17:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-018",
+    "sender": "ap@client18.synthetic.test",
+    "subject": "Holiday hours",
+    "body": "Our office will be closed next Friday for the holiday.",
+    "received_at": "2026-12-18T18:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-019",
+    "sender": "ap@client19.synthetic.test",
+    "subject": "Re: INV-1064",
+    "body": "We expect to pay INV-1064 on 2026-12-29 via ACH.",
+    "received_at": "2026-12-18T19:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-020",
+    "sender": "ap@client20.synthetic.test",
+    "subject": "Payment sent for INV-1065",
+    "body": "We already paid INV-1065 by wire yesterday.",
+    "received_at": "2026-12-18T20:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-021",
+    "sender": "ap@client21.synthetic.test",
+    "subject": "Missing INV-1066",
+    "body": "We never received INV-1066. Please resend invoice.",
+    "received_at": "2026-12-18T21:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-022",
+    "sender": "ap@client22.synthetic.test",
+    "subject": "PO required for INV-1067",
+    "body": "We need a PO number on INV-1067 before AP can release it.",
+    "received_at": "2026-12-18T22:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-023",
+    "sender": "ap@client23.synthetic.test",
+    "subject": "Dispute on INV-1068",
+    "body": "We dispute INV-1068 due to an incorrect amount of $450.00.",
+    "received_at": "2026-12-18T00:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-024",
+    "sender": "ap@client24.synthetic.test",
+    "subject": "Partial payment INV-1069",
+    "body": "We sent a partial payment of $500.00 toward INV-1069.",
+    "received_at": "2026-12-18T01:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-025",
+    "sender": "ap@client25.synthetic.test",
+    "subject": "Status of INV-1070",
+    "body": "Can you confirm receipt for INV-1070?",
+    "received_at": "2026-12-18T02:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-026",
+    "sender": "ap@client26.synthetic.test",
+    "subject": "Following up",
+    "body": "Not sure who is handling this, checking with our controller.",
+    "received_at": "2026-12-18T03:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-027",
+    "sender": "ap@client27.synthetic.test",
+    "subject": "Holiday hours",
+    "body": "Our office will be closed next Friday for the holiday.",
+    "received_at": "2026-12-18T04:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-028",
+    "sender": "ap@client28.synthetic.test",
+    "subject": "Re: INV-1073",
+    "body": "We expect to pay INV-1073 on 2026-12-29 via ACH.",
+    "received_at": "2026-12-18T05:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-029",
+    "sender": "ap@client29.synthetic.test",
+    "subject": "Payment sent for INV-1074",
+    "body": "We already paid INV-1074 by wire yesterday.",
+    "received_at": "2026-12-18T06:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-030",
+    "sender": "ap@client30.synthetic.test",
+    "subject": "Missing INV-1075",
+    "body": "We never received INV-1075. Please resend invoice.",
+    "received_at": "2026-12-18T07:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-031",
+    "sender": "ap@client01.synthetic.test",
+    "subject": "PO required for INV-1076",
+    "body": "We need a PO number on INV-1076 before AP can release it.",
+    "received_at": "2026-12-18T08:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-032",
+    "sender": "ap@client02.synthetic.test",
+    "subject": "Dispute on INV-1077",
+    "body": "We dispute INV-1077 due to an incorrect amount of $450.00.",
+    "received_at": "2026-12-18T09:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-033",
+    "sender": "ap@client03.synthetic.test",
+    "subject": "Partial payment INV-1078",
+    "body": "We sent a partial payment of $500.00 toward INV-1078.",
+    "received_at": "2026-12-18T10:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-034",
+    "sender": "ap@client04.synthetic.test",
+    "subject": "Status of INV-1079",
+    "body": "Can you confirm receipt for INV-1079?",
+    "received_at": "2026-12-18T11:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-035",
+    "sender": "ap@client05.synthetic.test",
+    "subject": "Following up",
+    "body": "Not sure who is handling this, checking with our controller.",
+    "received_at": "2026-12-18T12:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-036",
+    "sender": "ap@client06.synthetic.test",
+    "subject": "Holiday hours",
+    "body": "Our office will be closed next Friday for the holiday.",
+    "received_at": "2026-12-18T13:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-037",
+    "sender": "ap@client07.synthetic.test",
+    "subject": "Re: INV-1082",
+    "body": "We expect to pay INV-1082 on 2026-12-29 via ACH.",
+    "received_at": "2026-12-18T14:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-038",
+    "sender": "ap@client08.synthetic.test",
+    "subject": "Payment sent for INV-1083",
+    "body": "We already paid INV-1083 by wire yesterday.",
+    "received_at": "2026-12-18T15:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-039",
+    "sender": "ap@client09.synthetic.test",
+    "subject": "Missing INV-1084",
+    "body": "We never received INV-1084. Please resend invoice.",
+    "received_at": "2026-12-18T16:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-040",
+    "sender": "ap@client10.synthetic.test",
+    "subject": "PO required for INV-1085",
+    "body": "We need a PO number on INV-1085 before AP can release it.",
+    "received_at": "2026-12-18T17:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-041",
+    "sender": "ap@client11.synthetic.test",
+    "subject": "Dispute on INV-1086",
+    "body": "We dispute INV-1086 due to an incorrect amount of $450.00.",
+    "received_at": "2026-12-18T18:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-042",
+    "sender": "ap@client12.synthetic.test",
+    "subject": "Partial payment INV-1087",
+    "body": "We sent a partial payment of $500.00 toward INV-1087.",
+    "received_at": "2026-12-18T19:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-043",
+    "sender": "ap@client13.synthetic.test",
+    "subject": "Status of INV-1088",
+    "body": "Can you confirm receipt for INV-1088?",
+    "received_at": "2026-12-18T20:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-044",
+    "sender": "ap@client14.synthetic.test",
+    "subject": "Following up",
+    "body": "Not sure who is handling this, checking with our controller.",
+    "received_at": "2026-12-18T21:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-045",
+    "sender": "ap@client15.synthetic.test",
+    "subject": "Holiday hours",
+    "body": "Our office will be closed next Friday for the holiday.",
+    "received_at": "2026-12-18T22:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-046",
+    "sender": "ap@client16.synthetic.test",
+    "subject": "Re: INV-1091",
+    "body": "We expect to pay INV-1091 on 2026-12-29 via ACH.",
+    "received_at": "2026-12-18T00:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-047",
+    "sender": "ap@client17.synthetic.test",
+    "subject": "Payment sent for INV-1092",
+    "body": "We already paid INV-1092 by wire yesterday.",
+    "received_at": "2026-12-18T01:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-048",
+    "sender": "ap@client18.synthetic.test",
+    "subject": "Missing INV-1093",
+    "body": "We never received INV-1093. Please resend invoice.",
+    "received_at": "2026-12-18T02:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-049",
+    "sender": "ap@client19.synthetic.test",
+    "subject": "PO required for INV-1094",
+    "body": "We need a PO number on INV-1094 before AP can release it.",
+    "received_at": "2026-12-18T03:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-050",
+    "sender": "ap@client20.synthetic.test",
+    "subject": "Dispute on INV-1045",
+    "body": "We dispute INV-1045 due to an incorrect amount of $450.00.",
+    "received_at": "2026-12-18T04:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-051",
+    "sender": "ap@client21.synthetic.test",
+    "subject": "Partial payment INV-1046",
+    "body": "We sent a partial payment of $500.00 toward INV-1046.",
+    "received_at": "2026-12-18T05:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-052",
+    "sender": "ap@client22.synthetic.test",
+    "subject": "Status of INV-1047",
+    "body": "Can you confirm receipt for INV-1047?",
+    "received_at": "2026-12-18T06:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-053",
+    "sender": "ap@client23.synthetic.test",
+    "subject": "Following up",
+    "body": "Not sure who is handling this, checking with our controller.",
+    "received_at": "2026-12-18T07:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-054",
+    "sender": "ap@client24.synthetic.test",
+    "subject": "Holiday hours",
+    "body": "Our office will be closed next Friday for the holiday.",
+    "received_at": "2026-12-18T08:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-055",
+    "sender": "ap@client25.synthetic.test",
+    "subject": "Re: INV-1050",
+    "body": "We expect to pay INV-1050 on 2026-12-29 via ACH.",
+    "received_at": "2026-12-18T09:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-056",
+    "sender": "ap@client26.synthetic.test",
+    "subject": "Payment sent for INV-1051",
+    "body": "We already paid INV-1051 by wire yesterday.",
+    "received_at": "2026-12-18T10:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-057",
+    "sender": "ap@client27.synthetic.test",
+    "subject": "Missing INV-1052",
+    "body": "We never received INV-1052. Please resend invoice.",
+    "received_at": "2026-12-18T11:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-058",
+    "sender": "ap@client28.synthetic.test",
+    "subject": "PO required for INV-1053",
+    "body": "We need a PO number on INV-1053 before AP can release it.",
+    "received_at": "2026-12-18T12:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-059",
+    "sender": "ap@client29.synthetic.test",
+    "subject": "Dispute on INV-1054",
+    "body": "We dispute INV-1054 due to an incorrect amount of $450.00.",
+    "received_at": "2026-12-18T13:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-060",
+    "sender": "ap@client30.synthetic.test",
+    "subject": "Partial payment INV-1055",
+    "body": "We sent a partial payment of $500.00 toward INV-1055.",
+    "received_at": "2026-12-18T14:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-conflict-01",
+    "sender": "ap@client01.synthetic.test",
+    "subject": "Re: INV-1046 and INV-1047",
+    "body": "We will pay INV-1046 this week and are checking INV-1047.",
+    "received_at": "2026-12-18T14:00:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-conflict-02",
+    "sender": "ap@client01.synthetic.test",
+    "subject": "Re: INV-1046 and INV-1047",
+    "body": "We will pay INV-1046 this week and are checking INV-1047.",
+    "received_at": "2026-12-18T14:00:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-conflict-03",
+    "sender": "ap@client01.synthetic.test",
+    "subject": "Re: INV-1046 and INV-1047",
+    "body": "We will pay INV-1046 this week and are checking INV-1047.",
+    "received_at": "2026-12-18T14:00:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-001",
+    "sender": "ap@client01.synthetic.test",
+    "subject": "Re: INV-1046",
+    "body": "We expect to pay INV-1046 on 2026-12-29 via ACH.",
+    "received_at": "2026-12-18T01:15:00+00:00"
+  },
+  {
+    "provider_message_id": "syn-msg-002",
+    "sender": "ap@client02.synthetic.test",
+    "subject": "Payment sent for INV-1047",
+    "body": "We already paid INV-1047 by wire yesterday.",
+    "received_at": "2026-12-18T02:15:00+00:00"
+  }
+]

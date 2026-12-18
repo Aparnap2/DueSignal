@@ -1,0 +1,320 @@
+[
+  {
+    "provider_message_id": "syn-msg-001",
+    "expected_category": "PROMISE_TO_PAY",
+    "expected_invoice_reference": "INV-1046"
+  },
+  {
+    "provider_message_id": "syn-msg-002",
+    "expected_category": "PAYMENT_REPORTED",
+    "expected_invoice_reference": "INV-1047"
+  },
+  {
+    "provider_message_id": "syn-msg-003",
+    "expected_category": "INVOICE_NOT_RECEIVED",
+    "expected_invoice_reference": "INV-1048"
+  },
+  {
+    "provider_message_id": "syn-msg-004",
+    "expected_category": "PO_REQUEST",
+    "expected_invoice_reference": "INV-1049"
+  },
+  {
+    "provider_message_id": "syn-msg-005",
+    "expected_category": "AMOUNT_DISPUTE",
+    "expected_invoice_reference": "INV-1050"
+  },
+  {
+    "provider_message_id": "syn-msg-006",
+    "expected_category": "PARTIAL_PAYMENT",
+    "expected_invoice_reference": "INV-1051"
+  },
+  {
+    "provider_message_id": "syn-msg-007",
+    "expected_category": "PAYMENT_STATUS_QUERY",
+    "expected_invoice_reference": "INV-1052"
+  },
+  {
+    "provider_message_id": "syn-msg-008",
+    "expected_category": "UNCERTAIN",
+    "expected_invoice_reference": null
+  },
+  {
+    "provider_message_id": "syn-msg-009",
+    "expected_category": "OTHER",
+    "expected_invoice_reference": null
+  },
+  {
+    "provider_message_id": "syn-msg-010",
+    "expected_category": "PROMISE_TO_PAY",
+    "expected_invoice_reference": "INV-1055"
+  },
+  {
+    "provider_message_id": "syn-msg-011",
+    "expected_category": "PAYMENT_REPORTED",
+    "expected_invoice_reference": "INV-1056"
+  },
+  {
+    "provider_message_id": "syn-msg-012",
+    "expected_category": "INVOICE_NOT_RECEIVED",
+    "expected_invoice_reference": "INV-1057"
+  },
+  {
+    "provider_message_id": "syn-msg-013",
+    "expected_category": "PO_REQUEST",
+    "expected_invoice_reference": "INV-1058"
+  },
+  {
+    "provider_message_id": "syn-msg-014",
+    "expected_category": "AMOUNT_DISPUTE",
+    "expected_invoice_reference": "INV-1059"
+  },
+  {
+    "provider_message_id": "syn-msg-015",
+    "expected_category": "PARTIAL_PAYMENT",
+    "expected_invoice_reference": "INV-1060"
+  },
+  {
+    "provider_message_id": "syn-msg-016",
+    "expected_category": "PAYMENT_STATUS_QUERY",
+    "expected_invoice_reference": "INV-1061"
+  },
+  {
+    "provider_message_id": "syn-msg-017",
+    "expected_category": "UNCERTAIN",
+    "expected_invoice_reference": null
+  },
+  {
+    "provider_message_id": "syn-msg-018",
+    "expected_category": "OTHER",
+    "expected_invoice_reference": null
+  },
+  {
+    "provider_message_id": "syn-msg-019",
+    "expected_category": "PROMISE_TO_PAY",
+    "expected_invoice_reference": "INV-1064"
+  },
+  {
+    "provider_message_id": "syn-msg-020",
+    "expected_category": "PAYMENT_REPORTED",
+    "expected_invoice_reference": "INV-1065"
+  },
+  {
+    "provider_message_id": "syn-msg-021",
+    "expected_category": "INVOICE_NOT_RECEIVED",
+    "expected_invoice_reference": "INV-1066"
+  },
+  {
+    "provider_message_id": "syn-msg-022",
+    "expected_category": "PO_REQUEST",
+    "expected_invoice_reference": "INV-1067"
+  },
+  {
+    "provider_message_id": "syn-msg-023",
+    "expected_category": "AMOUNT_DISPUTE",
+    "expected_invoice_reference": "INV-1068"
+  },
+  {
+    "provider_message_id": "syn-msg-024",
+    "expected_category": "PARTIAL_PAYMENT",
+    "expected_invoice_reference": "INV-1069"
+  },
+  {
+    "provider_message_id": "syn-msg-025",
+    "expected_category": "PAYMENT_STATUS_QUERY",
+    "expected_invoice_reference": "INV-1070"
+  },
+  {
+    "provider_message_id": "syn-msg-026",
+    "expected_category": "UNCERTAIN",
+    "expected_invoice_reference": null
+  },
+  {
+    "provider_message_id": "syn-msg-027",
+    "expected_category": "OTHER",
+    "expected_invoice_reference": null
+  },
+  {
+    "provider_message_id": "syn-msg-028",
+    "expected_category": "PROMISE_TO_PAY",
+    "expected_invoice_reference": "INV-1073"
+  },
+  {
+    "provider_message_id": "syn-msg-029",
+    "expected_category": "PAYMENT_REPORTED",
+    "expected_invoice_reference": "INV-1074"
+  },
+  {
+    "provider_message_id": "syn-msg-030",
+    "expected_category": "INVOICE_NOT_RECEIVED",
+    "expected_invoice_reference": "INV-1075"
+  },
+  {
+    "provider_message_id": "syn-msg-031",
+    "expected_category": "PO_REQUEST",
+    "expected_invoice_reference": "INV-1076"
+  },
+  {
+    "provider_message_id": "syn-msg-032",
+    "expected_category": "AMOUNT_DISPUTE",
+    "expected_invoice_reference": "INV-1077"
+  },
+  {
+    "provider_message_id": "syn-msg-033",
+    "expected_category": "PARTIAL_PAYMENT",
+    "expected_invoice_reference": "INV-1078"
+  },
+  {
+    "provider_message_id": "syn-msg-034",
+    "expected_category": "PAYMENT_STATUS_QUERY",
+    "expected_invoice_reference": "INV-1079"
+  },
+  {
+    "provider_message_id": "syn-msg-035",
+    "expected_category": "UNCERTAIN",
+    "expected_invoice_reference": null
+  },
+  {
+    "provider_message_id": "syn-msg-036",
+    "expected_category": "OTHER",
+    "expected_invoice_reference": null
+  },
+  {
+    "provider_message_id": "syn-msg-037",
+    "expected_category": "PROMISE_TO_PAY",
+    "expected_invoice_reference": "INV-1082"
+  },
+  {
+    "provider_message_id": "syn-msg-038",
+    "expected_category": "PAYMENT_REPORTED",
+    "expected_invoice_reference": "INV-1083"
+  },
+  {
+    "provider_message_id": "syn-msg-039",
+    "expected_category": "INVOICE_NOT_RECEIVED",
+    "expected_invoice_reference": "INV-1084"
+  },
+  {
+    "provider_message_id": "syn-msg-040",
+    "expected_category": "PO_REQUEST",
+    "expected_invoice_reference": "INV-1085"
+  },
+  {
+    "provider_message_id": "syn-msg-041",
+    "expected_category": "AMOUNT_DISPUTE",
+    "expected_invoice_reference": "INV-1086"
+  },
+  {
+    "provider_message_id": "syn-msg-042",
+    "expected_category": "PARTIAL_PAYMENT",
+    "expected_invoice_reference": "INV-1087"
+  },
+  {
+    "provider_message_id": "syn-msg-043",
+    "expected_category": "PAYMENT_STATUS_QUERY",
+    "expected_invoice_reference": "INV-1088"
+  },
+  {
+    "provider_message_id": "syn-msg-044",
+    "expected_category": "UNCERTAIN",
+    "expected_invoice_reference": null
+  },
+  {
+    "provider_message_id": "syn-msg-045",
+    "expected_category": "OTHER",
+    "expected_invoice_reference": null
+  },
+  {
+    "provider_message_id": "syn-msg-046",
+    "expected_category": "PROMISE_TO_PAY",
+    "expected_invoice_reference": "INV-1091"
+  },
+  {
+    "provider_message_id": "syn-msg-047",
+    "expected_category": "PAYMENT_REPORTED",
+    "expected_invoice_reference": "INV-1092"
+  },
+  {
+    "provider_message_id": "syn-msg-048",
+    "expected_category": "INVOICE_NOT_RECEIVED",
+    "expected_invoice_reference": "INV-1093"
+  },
+  {
+    "provider_message_id": "syn-msg-049",
+    "expected_category": "PO_REQUEST",
+    "expected_invoice_reference": "INV-1094"
+  },
+  {
+    "provider_message_id": "syn-msg-050",
+    "expected_category": "AMOUNT_DISPUTE",
+    "expected_invoice_reference": "INV-1045"
+  },
+  {
+    "provider_message_id": "syn-msg-051",
+    "expected_category": "PARTIAL_PAYMENT",
+    "expected_invoice_reference": "INV-1046"
+  },
+  {
+    "provider_message_id": "syn-msg-052",
+    "expected_category": "PAYMENT_STATUS_QUERY",
+    "expected_invoice_reference": "INV-1047"
+  },
+  {
+    "provider_message_id": "syn-msg-053",
+    "expected_category": "UNCERTAIN",
+    "expected_invoice_reference": null
+  },
+  {
+    "provider_message_id": "syn-msg-054",
+    "expected_category": "OTHER",
+    "expected_invoice_reference": null
+  },
+  {
+    "provider_message_id": "syn-msg-055",
+    "expected_category": "PROMISE_TO_PAY",
+    "expected_invoice_reference": "INV-1050"
+  },
+  {
+    "provider_message_id": "syn-msg-056",
+    "expected_category": "PAYMENT_REPORTED",
+    "expected_invoice_reference": "INV-1051"
+  },
+  {
+    "provider_message_id": "syn-msg-057",
+    "expected_category": "INVOICE_NOT_RECEIVED",
+    "expected_invoice_reference": "INV-1052"
+  },
+  {
+    "provider_message_id": "syn-msg-058",
+    "expected_category": "PO_REQUEST",
+    "expected_invoice_reference": "INV-1053"
+  },
+  {
+    "provider_message_id": "syn-msg-059",
+    "expected_category": "AMOUNT_DISPUTE",
+    "expected_invoice_reference": "INV-1054"
+  },
+  {
+    "provider_message_id": "syn-msg-060",
+    "expected_category": "PARTIAL_PAYMENT",
+    "expected_invoice_reference": "INV-1055"
+  },
+  {
+    "provider_message_id": "syn-conflict-01",
+    "expected_category": "PROMISE_TO_PAY",
+    "expected_invoice_reference": null,
+    "expected_ambiguous": true
+  },
+  {
+    "provider_message_id": "syn-conflict-02",
+    "expected_category": "PROMISE_TO_PAY",
+    "expected_invoice_reference": null,
+    "expected_ambiguous": true
+  },
+  {
+    "provider_message_id": "syn-conflict-03",
+    "expected_category": "PROMISE_TO_PAY",
+    "expected_invoice_reference": null,
+    "expected_ambiguous": true
+  }
+]

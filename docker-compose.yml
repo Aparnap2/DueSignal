@@ -1,0 +1,62 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-duesignal}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-duesignal_dev}
+      POSTGRES_DB: ${POSTGRES_DB:-duesignal}
+    ports:
+      - "${DUESIGNAL_PG_PORT:-5433}:5432"
+    volumes:
+      - duesignal_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-duesignal} -d ${POSTGRES_DB:-duesignal}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "${DUESIGNAL_REDIS_PORT:-6380}:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-duesignal}:${POSTGRES_PASSWORD:-duesignal_dev}@postgres:5432/${POSTGRES_DB:-duesignal}
+      REDIS_URL: redis://redis:6379/0
+      UPLOAD_STORAGE_DIR: /app/storage/uploads
+    ports:
+      - "8000:8000"
+    volumes:
+      - duesignal_uploads:/app/storage/uploads
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  web:
+    build:
+      context: ./apps/web
+      dockerfile: Dockerfile
+    environment:
+      NEXT_PUBLIC_API_BASE_URL: http://localhost:8000
+      NEXT_PUBLIC_SYNTHETIC_DEMO_MODE: "true"
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  duesignal_pg_data:
+  duesignal_uploads:
